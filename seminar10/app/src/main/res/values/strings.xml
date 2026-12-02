@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">seminar10</string>
+    <string name="adauga_masina">Adauga masina</string>
+    <string name="lista_masini">Lista masini</string>
+    <string name="ex_albastru">ex: albastru</string>
+    <string name="ex_1997">ex: 1997</string>
+    <string name="salveaza_masina">Salveaza masina</string>
+    <string name="culoarea_dupa_care_filtram">Culoarea dupa care filtram</string>
+    <string name="filtrare">Filtrare</string>
+    <string name="toate">Toate</string>
+</resources>
